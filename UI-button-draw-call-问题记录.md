@@ -1,5 +1,6 @@
 ### UI button draw call 问题记录
 ********************************
+#### 问题
 在unity hello world项目中, 创建一个button(默认配置), 生成prefab, 使用script 
 
 ```
@@ -10,7 +11,7 @@ for (int i = 0; i < 5; i++)
     UnityEngine.UI.Button button = buttonObject.GetComponent<UnityEngine.UI.Button>();  
 }  
 ```
-Instantiate 5 个button, 但是draw call 每个button都消耗2个
+Instantiate 5 个button, 但是**每个button都使用2个draw call**
 
 #### 记录欢哥答疑:
 1. button存在两个渲染材质, 一个button的底图, 一个button的文字.
