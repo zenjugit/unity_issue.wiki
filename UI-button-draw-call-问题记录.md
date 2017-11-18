@@ -19,7 +19,7 @@ Instantiate 5 个button, 但是**每个button都使用2个draw call**
 
 删除文字后 drawcall由10降低到2.
 #### 发现新问题
-将text从button移除, 独立出来,放到Hierarchy后列draw call时高时低.
+将text从button移除, 独立出来,放到Hierarchy后列. draw call时高时低.
 发现是text和button重叠时候造成drawcall 时高时低, 如果有重叠, drawcall会高一些.
 
 ### 总结:
