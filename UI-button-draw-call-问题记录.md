@@ -23,7 +23,7 @@ Instantiate 5 个button, 但是**每个button都使用2个draw call**
 发现是text和button重叠时候造成drawcall 时高时低, 如果有重叠, drawcall会高一些.
 
 ### 总结:
-* Unity 在ui 渲染上 按照Hierarchy次序, 
+* Unity 在ui 渲染上 按照Hierarchy次序(补充: 如果是script Instantiate的话, 以Instantiate顺序依次渲染)
 * Unity会对同一区域做预处理(比如text覆盖在button上), 如果发现不能合并, 则会直接提交一次drawcall.
 * **等待后续深入了解后修正观点**
 
