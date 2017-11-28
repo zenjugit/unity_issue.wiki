@@ -1,1 +1,3 @@
-worldPosition 在屏幕缩放时候使用绝对值, localPosition会自动缩放
+worldPosition 在屏幕缩放时候使用绝对值, 
+localPosition会根据锚点自动缩放
+UI开发过程中需要不断拉伸缩放屏幕来测试
