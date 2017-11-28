@@ -1,0 +1,1 @@
+worldPosition 在屏幕缩放时候使用绝对值, localPosition会自动缩放
